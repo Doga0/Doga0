@@ -7,6 +7,9 @@ I build practical AI systems, focusing on language-model-based applications and 
 I'm particularly interested in efficient neural architectures and turning research ideas into working systems.
 
 <p align="center">
+  <a href="https://doga0.github.io/">
+    <img src="https://img.shields.io/badge/WEBSITE-24292F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website" />
+  </a>
   <a href="https://www.linkedin.com/in/do%C4%9Fa-oyta%C3%A7-0240b622a/">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
